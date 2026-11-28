@@ -15,3 +15,10 @@ Understand → Derive → Prove → Solve → Implement → Apply → Break
 - **Implement:** Translate the mathematics into code.
 - **Apply:** Use it in practical or real-world problems.
 - **Break:** Explore limitations, edge cases, and failure cases.
+
+## Currently Working
+
+| Branch  | Topic       | Status  |
+| ------- | ----------- | ------- |
+| Calculus | Linear vs Non-linear Equations | Working |
+|         |             |         |
