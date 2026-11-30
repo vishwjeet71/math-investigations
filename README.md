@@ -1,24 +1,21 @@
 # About This Repo
 
-In this repo, I investigate and experiment with mathematical concepts to develop a deeper understanding and stronger intuition.
+In this repository, I investigate and experiment with mathematical concepts to develop a deeper understanding and stronger intuition.
 
-The key framework I follow is:
+## My Methodology
 
-```text
-Understand → Derive → Prove → Solve → Implement → Apply → Break
-```
+I follow a structured framework to investigate and understand each concept:
 
-- **Understand:** Know what the concept means.
-- **Derive:** Rebuild the formulas from first principles.
-- **Prove:** Understand and prove why they work.
-- **Solve:** Use the concept to solve problems.
-- **Implement:** Translate the mathematics into code.
-- **Apply:** Use it in practical or real-world problems.
-- **Break:** Explore limitations, edge cases, and failure cases.
+**1. Problem:** Understand the problem that existed before the concept was introduced.
+
+**2. Reasoning:** Investigate the problem, the limitations of previous approaches, and the mathematical motivations behind developing the concept.
+
+**3. Derivation:** Derive the concept from fundamental mathematical principles.
+
+**4. Verification:** Verify whether the concept is mathematically consistent and valid.
 
 ## Currently Working
 
-| Branch  | Topic       | Status  |
-| ------- | ----------- | ------- |
-| Calculus | Linear vs Non-linear Equations | Working |
-|         |             |         |
+| Branch | Topic | Status |
+|---|---|---|
+| Calculus | Linear vs. Non-linear Equations | In Progress |
